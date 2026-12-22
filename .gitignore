@@ -1,0 +1,16 @@
+# Build intermediates
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+
+# Local runtime data
+*.log
+manual_hidden.txt
+active_blips.txt
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vs/
